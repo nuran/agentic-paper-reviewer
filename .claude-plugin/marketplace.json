@@ -1,9 +1,8 @@
 {
-  "name": "tirandagan-paper-reviewer",
-  "description": "Agentic Research Paper Reviewer, a Claude Code plugin by Tiran Dagan.",
+  "name": "nuran-paper-reviewer",
+  "description": "Nuran Kasthuriarachchi's marketplace for Agentic Research Paper Reviewer, a Claude Code plugin by Tiran Dagan.",
   "owner": {
-    "name": "Tiran Dagan",
-    "email": "tiran@tirandagan.com"
+    "name": "Nuran Kasthuriarachchi"
   },
   "plugins": [
     {

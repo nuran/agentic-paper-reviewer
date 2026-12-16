@@ -5,7 +5,8 @@
 <h1 align="center">Agentic Research Paper Reviewer</h1>
 
 <p align="center">
-  <em>A Claude Code plugin by <a href="https://github.com/tirandagan">Tiran Dagan</a>.
+  <em>A Claude Code plugin by <a href="https://github.com/tirandagan">Tiran Dagan</a>,
+  distributed by <a href="https://github.com/nuran">Nuran Kasthuriarachchi</a>.
   Detailed, grounded feedback on your research paper in one sitting instead of one review cycle.</em>
 </p>
 
@@ -95,16 +96,16 @@ those 16 papers and what it contributed is listed under
 **From this repo's marketplace,** in Claude Code (2.1.275 or later):
 
 ```
-/plugin install agentic-paper-reviewer --marketplace tirandagan/agentic-paper-reviewer
+/plugin install agentic-paper-reviewer --marketplace nuran/agentic-paper-reviewer
 ```
 
-On older versions, run `/plugin marketplace add tirandagan/agentic-paper-reviewer`,
-then `/plugin install agentic-paper-reviewer@tirandagan-paper-reviewer`.
+On older versions, run `/plugin marketplace add nuran/agentic-paper-reviewer`,
+then `/plugin install agentic-paper-reviewer@nuran-paper-reviewer`.
 
 **Or from a clone,** without a marketplace:
 
 ```bash
-git clone https://github.com/tirandagan/agentic-paper-reviewer.git ~/.claude-plugins/agentic-paper-reviewer
+git clone https://github.com/nuran/agentic-paper-reviewer.git ~/.claude-plugins/agentic-paper-reviewer
 claude --plugin-dir ~/.claude-plugins/agentic-paper-reviewer
 ```
 

@@ -18,20 +18,20 @@
 In Claude Code (2.1.275 or later):
 
 ```
-/plugin install agentic-paper-reviewer --marketplace tirandagan/agentic-paper-reviewer
+/plugin install agentic-paper-reviewer --marketplace nuran/agentic-paper-reviewer
 ```
 
 On older versions:
 
 ```
-/plugin marketplace add tirandagan/agentic-paper-reviewer
-/plugin install agentic-paper-reviewer@tirandagan-paper-reviewer
+/plugin marketplace add nuran/agentic-paper-reviewer
+/plugin install agentic-paper-reviewer@nuran-paper-reviewer
 ```
 
 Or from a clone, for one session:
 
 ```bash
-git clone https://github.com/tirandagan/agentic-paper-reviewer.git ~/.claude-plugins/agentic-paper-reviewer
+git clone https://github.com/nuran/agentic-paper-reviewer.git ~/.claude-plugins/agentic-paper-reviewer
 claude --plugin-dir ~/.claude-plugins/agentic-paper-reviewer
 ```
 
